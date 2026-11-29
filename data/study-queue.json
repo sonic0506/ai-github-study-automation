@@ -1,214 +1,241 @@
 {
   "version": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "maxDailyDrafts": 3,
   "candidates": [
     {
       "repository": "morluto/rea",
       "priority": 63.57,
       "reasons": [
-        "growth_24h: +1308 stars",
+        "growth_24h: +1065 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 481212"
+        "total_stars: 482277"
       ],
       "status": "selected"
     },
     {
       "repository": "pingdotgg/t3code",
-      "priority": 57.17,
+      "priority": 49.09,
       "reasons": [
-        "growth_24h: +1187 stars",
+        "growth_24h: +751 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 82253"
-      ],
-      "status": "selected"
-    },
-    {
-      "repository": "nexu-io/opengame",
-      "priority": 52.72,
-      "reasons": [
-        "growth_24h: +1220 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 2313"
+        "total_stars: 83004"
       ],
       "status": "selected"
     },
     {
       "repository": "Ebony-Vinyl/dsh-our-free-model",
-      "priority": 48.24,
+      "priority": 44.36,
       "reasons": [
-        "growth_24h: +891 stars",
+        "growth_24h: +622 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 89180"
+        "total_stars: 89802"
       ],
-      "status": "queued"
-    },
-    {
-      "repository": "heygen-com/hyperframes",
-      "priority": 40.58,
-      "reasons": [
-        "growth_24h: +639 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 91565"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "xerj-org/xerj",
-      "priority": 39.67,
-      "reasons": [
-        "growth_24h: +680 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 22342"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "zhouxiaoka/autoclip",
-      "priority": 37.39,
-      "reasons": [
-        "growth_24h: +617 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 17634"
-      ],
-      "status": "queued"
+      "status": "selected"
     },
     {
       "repository": "alesha-pro/llm.asm",
-      "priority": 35.65,
+      "priority": 43.37,
       "reasons": [
-        "growth_24h: +663 stars",
+        "growth_24h: +734 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 2256"
+        "total_stars: 2990"
       ],
       "status": "queued"
     },
     {
-      "repository": "f/prompts.chat",
-      "priority": 25.18,
+      "repository": "ccch1mneyyy/dsh-Go",
+      "priority": 41.83,
       "reasons": [
-        "growth_24h: +102 stars",
+        "growth_24h: +594 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 178706"
+        "total_stars: 33956"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "nexu-io/opengame",
+      "priority": 41,
+      "reasons": [
+        "growth_24h: +671 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 2984"
       ],
       "status": "queued"
     },
     {
       "repository": "gary23w/f-ck_data_brokers",
-      "priority": 25.08,
+      "priority": 38.49,
       "reasons": [
-        "total_stars: 730",
+        "growth_24h: +636 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 1366"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "gitroomhq/postiz-app",
+      "priority": 31.29,
+      "reasons": [
+        "total_stars: 42610",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "Red2076-arch/waifu2x-image-upscaler-windows",
-      "priority": 24.83,
+      "repository": "atuizz/posewear",
+      "priority": 26.85,
       "reasons": [
-        "total_stars: 620",
+        "total_stars: 2330",
         "new_repository"
       ],
       "status": "queued"
     },
     {
       "repository": "ollama/ollama",
-      "priority": 24.65,
+      "priority": 25.44,
       "reasons": [
-        "growth_24h: +82 stars",
+        "growth_24h: +88 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 188330"
+        "total_stars: 188418"
       ],
       "status": "queued"
     },
     {
-      "repository": "ferretgeek/prokbot-plus",
-      "priority": 22.75,
+      "repository": "f/prompts.chat",
+      "priority": 25.28,
       "reasons": [
-        "total_stars: 158",
+        "growth_24h: +86 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 178792"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "sol1560/Captae",
+      "priority": 24.93,
+      "reasons": [
+        "total_stars: 661",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "Significant-Gravitas/AutoGPT",
-      "priority": 22.5,
+      "repository": "abhinavsaini1/grand-tour-codebase-walkthrough",
+      "priority": 23.19,
       "reasons": [
-        "growth_24h: +12 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 188214"
+        "total_stars: 212",
+        "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "pwnedlabs/ai-security-labs",
-      "priority": 22.08,
+      "repository": "khalilur14103026/crypto-accumulation-scanner",
+      "priority": 23.19,
       "reasons": [
-        "total_stars: 102",
+        "total_stars: 211",
+        "new_repository"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "thebodytheory01-commits/final-round-ai-desktop",
+      "priority": 23.19,
+      "reasons": [
+        "total_stars: 211",
+        "new_repository"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "Niruthiya04/echomind-voice-assistant",
+      "priority": 23.18,
+      "reasons": [
+        "total_stars: 210",
         "new_repository"
       ],
       "status": "queued"
     },
     {
       "repository": "huggingface/transformers",
-      "priority": 21.97,
+      "priority": 22.8,
       "reasons": [
+        "growth_24h: +22 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 169309"
+        "total_stars: 169331"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "LofiSu/LofiBot",
+      "priority": 22.79,
+      "reasons": [
+        "total_stars: 163",
+        "new_repository"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "Significant-Gravitas/AutoGPT",
+      "priority": 22.28,
+      "reasons": [
+        "growth_24h: +4 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 188218"
       ],
       "status": "queued"
     },
     {
       "repository": "DietrichGebert/ponytail",
-      "priority": 45.44,
+      "priority": 47.4,
       "reasons": [
-        "growth_24h: +759 stars",
+        "growth_24h: +670 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 200168",
-        "skip: study_exists"
-      ],
-      "status": "skipped_study_exists"
-    },
-    {
-      "repository": "firecrawl/firecrawl",
-      "priority": 44.15,
-      "reasons": [
-        "growth_24h: +714 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 211725",
+        "total_stars: 200838",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "affaan-m/ECC",
-      "priority": 39.67,
+      "priority": 45.56,
       "reasons": [
-        "growth_24h: +548 stars",
+        "growth_24h: +603 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 311906",
+        "total_stars: 312509",
+        "skip: study_exists"
+      ],
+      "status": "skipped_study_exists"
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "priority": 45.15,
+      "reasons": [
+        "growth_24h: +608 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 212333",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "NousResearch/hermes-agent",
-      "priority": 28.3,
+      "priority": 29.35,
       "reasons": [
-        "growth_24h: +184 stars",
+        "growth_24h: +178 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 266606",
+        "total_stars: 266784",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "n8n-io/n8n",
-      "priority": 22.44,
+      "priority": 24.68,
       "reasons": [
-        "growth_24h: +4 stars",
+        "growth_24h: +63 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 212337",
+        "total_stars: 212400",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
