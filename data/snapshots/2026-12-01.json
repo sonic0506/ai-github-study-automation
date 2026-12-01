@@ -1,0 +1,2458 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "repositories": [
+    {
+      "repository": "0x4m4/hexstrike-ai",
+      "stars": 14035
+    },
+    {
+      "repository": "0xPlaygrounds/rig",
+      "stars": 9333
+    },
+    {
+      "repository": "0xS4N4TG/kinetograph",
+      "stars": 551
+    },
+    {
+      "repository": "1173591564/memory-manage",
+      "stars": 184
+    },
+    {
+      "repository": "1jehuang/jcode",
+      "stars": 22188
+    },
+    {
+      "repository": "1lamech/ai-image-generator-prompts",
+      "stars": 211
+    },
+    {
+      "repository": "1Panel-dev/MaxKB",
+      "stars": 23239
+    },
+    {
+      "repository": "21stware/bowel",
+      "stars": 1052
+    },
+    {
+      "repository": "2430816465/campus-knowledge-agent",
+      "stars": 100
+    },
+    {
+      "repository": "255308153/CtxGuard",
+      "stars": 189
+    },
+    {
+      "repository": "2akouwu/reverify",
+      "stars": 1357
+    },
+    {
+      "repository": "2noise/ChatTTS",
+      "stars": 40052
+    },
+    {
+      "repository": "849879772/recruitops-agent",
+      "stars": 156
+    },
+    {
+      "repository": "8hjkkwikl8/ai-portfolio",
+      "stars": 106
+    },
+    {
+      "repository": "a2aproject/A2A",
+      "stars": 26764
+    },
+    {
+      "repository": "aa1143/NamiAgent",
+      "stars": 647
+    },
+    {
+      "repository": "aaif-goose/goose",
+      "stars": 57189
+    },
+    {
+      "repository": "aaravshah1311/Agent-2",
+      "stars": 182
+    },
+    {
+      "repository": "AbdelStark/awesome-typesafe-jev",
+      "stars": 621
+    },
+    {
+      "repository": "abhinavsaini1/grand-tour-codebase-walkthrough",
+      "stars": 212
+    },
+    {
+      "repository": "AccumulateMore/CV",
+      "stars": 24380
+    },
+    {
+      "repository": "Acly/krita-ai-diffusion",
+      "stars": 10975
+    },
+    {
+      "repository": "acryldev/acryl",
+      "stars": 283
+    },
+    {
+      "repository": "actionow-ai/vvv",
+      "stars": 578
+    },
+    {
+      "repository": "activepieces/activepieces",
+      "stars": 25816
+    },
+    {
+      "repository": "adongwanai/AgentGuide",
+      "stars": 12413
+    },
+    {
+      "repository": "adtexterry-lgtm/unigit-ecosystem",
+      "stars": 1854
+    },
+    {
+      "repository": "affaan-m/ECC",
+      "stars": 313948
+    },
+    {
+      "repository": "agdinis/ai--manus",
+      "stars": 139
+    },
+    {
+      "repository": "agent-for-dummys/Agent-For-Dummies",
+      "stars": 203
+    },
+    {
+      "repository": "agent-labs-dev/fastbrowse",
+      "stars": 235
+    },
+    {
+      "repository": "agent-launch/agent-launcher",
+      "stars": 259
+    },
+    {
+      "repository": "agent0ai/tuxee",
+      "stars": 524
+    },
+    {
+      "repository": "Agenta-AI/awesome-ai-agent-platforms",
+      "stars": 169
+    },
+    {
+      "repository": "agentes-chat/agentes-chat",
+      "stars": 2136
+    },
+    {
+      "repository": "agentscope-ai/agentscope",
+      "stars": 36981
+    },
+    {
+      "repository": "agentscope-ai/QwenPaw",
+      "stars": 38362
+    },
+    {
+      "repository": "agentsea/nautilo",
+      "stars": 299
+    },
+    {
+      "repository": "agno-agi/agno",
+      "stars": 43350
+    },
+    {
+      "repository": "ahang008/ah-douyin-clean-downloader",
+      "stars": 257
+    },
+    {
+      "repository": "ahujasid/mcp-for-blender",
+      "stars": 36561
+    },
+    {
+      "repository": "AienTech/dossier",
+      "stars": 5577
+    },
+    {
+      "repository": "aimeoa/hanshuang-codex",
+      "stars": 1157
+    },
+    {
+      "repository": "AIshihzong/awesome-reverse-engineer-anything",
+      "stars": 1038
+    },
+    {
+      "repository": "aishwaryanr/awesome-generative-ai-guide",
+      "stars": 30457
+    },
+    {
+      "repository": "Akun-python/autumn-recruitment",
+      "stars": 320
+    },
+    {
+      "repository": "AlephAITech/DoubaoWorkGuide",
+      "stars": 276
+    },
+    {
+      "repository": "alesha-pro/llm.asm",
+      "stars": 4376
+    },
+    {
+      "repository": "alexsergivan/kwant",
+      "stars": 699
+    },
+    {
+      "repository": "alibaba/nacos",
+      "stars": 33551
+    },
+    {
+      "repository": "alibaba/qz-browser-agent",
+      "stars": 234
+    },
+    {
+      "repository": "alphafalcongamer-creator/ai--manus",
+      "stars": 139
+    },
+    {
+      "repository": "Amal-David/awesome-jev",
+      "stars": 250
+    },
+    {
+      "repository": "amark/gun",
+      "stars": 19170
+    },
+    {
+      "repository": "amitshekhariitbhu/ai-system-design",
+      "stars": 1147
+    },
+    {
+      "repository": "amontlabs/lcu",
+      "stars": 2587
+    },
+    {
+      "repository": "ANDRETRIPOL/OpenGhost",
+      "stars": 305
+    },
+    {
+      "repository": "Anil-matcha/Open-Generative-AI",
+      "stars": 37149
+    },
+    {
+      "repository": "AnotiaWang/awesome-decision-models",
+      "stars": 758
+    },
+    {
+      "repository": "anthropics/claude-plugins-official",
+      "stars": 48835
+    },
+    {
+      "repository": "arberpilafi8-blip/ai--manus",
+      "stars": 139
+    },
+    {
+      "repository": "arc53/DocsGPT",
+      "stars": 18390
+    },
+    {
+      "repository": "ArihantDeva/heimdall",
+      "stars": 144
+    },
+    {
+      "repository": "aru-labs/lossless-memory",
+      "stars": 175
+    },
+    {
+      "repository": "asgeirtj/system_prompts_leaks",
+      "stars": 73847
+    },
+    {
+      "repository": "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "stars": 37958
+    },
+    {
+      "repository": "ashutoshsinghpr7/wikiskill",
+      "stars": 294
+    },
+    {
+      "repository": "AskTheWay/dsh-auto-memory",
+      "stars": 140
+    },
+    {
+      "repository": "AstrBotDevs/AstrBot",
+      "stars": 47802
+    },
+    {
+      "repository": "Atomburstofficial/geiger",
+      "stars": 174
+    },
+    {
+      "repository": "atria-asi/Atria-Dawn",
+      "stars": 640
+    },
+    {
+      "repository": "atuizz/posewear",
+      "stars": 2436
+    },
+    {
+      "repository": "Avinash-jetwani/jevmem",
+      "stars": 156
+    },
+    {
+      "repository": "awangwang123/jianhao-travel-planner",
+      "stars": 456
+    },
+    {
+      "repository": "baihua2471/mcd-expiry-butler",
+      "stars": 65
+    },
+    {
+      "repository": "Balanov/latch",
+      "stars": 23
+    },
+    {
+      "repository": "Balanov/shim",
+      "stars": 85
+    },
+    {
+      "repository": "Balanov/uncut",
+      "stars": 102
+    },
+    {
+      "repository": "bam-bam-2/solo-skills",
+      "stars": 449
+    },
+    {
+      "repository": "Banan1cee/whale_girl",
+      "stars": 1116
+    },
+    {
+      "repository": "bdg9412/artex-ko-plus",
+      "stars": 297
+    },
+    {
+      "repository": "beckettharriman/openfill",
+      "stars": 371
+    },
+    {
+      "repository": "bee-san/Ciphey",
+      "stars": 21802
+    },
+    {
+      "repository": "bentoml/BentoML",
+      "stars": 8956
+    },
+    {
+      "repository": "BerriAI/litellm",
+      "stars": 64236
+    },
+    {
+      "repository": "better-vault/better-vault",
+      "stars": 161
+    },
+    {
+      "repository": "beyondtahir/beyondgtaclips",
+      "stars": 173
+    },
+    {
+      "repository": "big0lives/codex-task-pointer",
+      "stars": 213
+    },
+    {
+      "repository": "bighadj22/Wocart",
+      "stars": 432
+    },
+    {
+      "repository": "bilibili/Index-Translate",
+      "stars": 2230
+    },
+    {
+      "repository": "blader/humanizer",
+      "stars": 75609
+    },
+    {
+      "repository": "blendi-remade/dioramas",
+      "stars": 978
+    },
+    {
+      "repository": "BoardUI/boardui",
+      "stars": 1326
+    },
+    {
+      "repository": "bojieli/ai-agent-book",
+      "stars": 60509
+    },
+    {
+      "repository": "bojieli/ai-infra-book",
+      "stars": 8491
+    },
+    {
+      "repository": "bookleme/bookleme",
+      "stars": 328
+    },
+    {
+      "repository": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "stars": 383
+    },
+    {
+      "repository": "browser-use/browser-harness",
+      "stars": 19316
+    },
+    {
+      "repository": "browser-use/browser-use",
+      "stars": 122459
+    },
+    {
+      "repository": "browser-use/web-ui",
+      "stars": 16672
+    },
+    {
+      "repository": "browserbase/stagehand",
+      "stars": 26203
+    },
+    {
+      "repository": "budtmo/docker-android",
+      "stars": 16223
+    },
+    {
+      "repository": "bytedance/axion1_0",
+      "stars": 106
+    },
+    {
+      "repository": "bytedance/deer-flow",
+      "stars": 86030
+    },
+    {
+      "repository": "C4rohan/Lampline",
+      "stars": 239
+    },
+    {
+      "repository": "camel-ai/camel",
+      "stars": 18086
+    },
+    {
+      "repository": "camel-ai/owl",
+      "stars": 20198
+    },
+    {
+      "repository": "can1357/oh-my-pi",
+      "stars": 40257
+    },
+    {
+      "repository": "canivel/dynolab",
+      "stars": 407
+    },
+    {
+      "repository": "Canner/WrenAI",
+      "stars": 18445
+    },
+    {
+      "repository": "career-ops-hq/career-ops",
+      "stars": 85836
+    },
+    {
+      "repository": "carla-simulator/carla",
+      "stars": 14742
+    },
+    {
+      "repository": "carloslfu/slotstream",
+      "stars": 677
+    },
+    {
+      "repository": "Cattmonkey/ChaosIntelligence",
+      "stars": 348
+    },
+    {
+      "repository": "cbrock84/headcount",
+      "stars": 2582
+    },
+    {
+      "repository": "ccch1mneyyy/dsh-Go",
+      "stars": 35722
+    },
+    {
+      "repository": "cdcailf/cjkfold",
+      "stars": 201
+    },
+    {
+      "repository": "chanke17/KuroCat",
+      "stars": 927
+    },
+    {
+      "repository": "chatvia/chatvia",
+      "stars": 52
+    },
+    {
+      "repository": "cheaper-inference/OmniRoute",
+      "stars": 91534
+    },
+    {
+      "repository": "chenkanglin198904/Personal_External_Brain",
+      "stars": 201
+    },
+    {
+      "repository": "chenxiachan/textfold",
+      "stars": 1635
+    },
+    {
+      "repository": "CherryHQ/cherry-studio",
+      "stars": 54028
+    },
+    {
+      "repository": "chipfighter/context-attachment-manager",
+      "stars": 838
+    },
+    {
+      "repository": "chroma-core/chroma",
+      "stars": 29812
+    },
+    {
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60037
+    },
+    {
+      "repository": "chutingyean/Agent-Cockpit",
+      "stars": 525
+    },
+    {
+      "repository": "chuxuan861119/zhichan-xiaozhan-work",
+      "stars": 323
+    },
+    {
+      "repository": "Cinnamon/kotaemon",
+      "stars": 25946
+    },
+    {
+      "repository": "cisco-ai-defense/project-quarry",
+      "stars": 112
+    },
+    {
+      "repository": "citrolabs/ego-lite",
+      "stars": 25433
+    },
+    {
+      "repository": "ck-ys/SmartDock",
+      "stars": 328
+    },
+    {
+      "repository": "closure5573/facefusion-fp8",
+      "stars": 325
+    },
+    {
+      "repository": "cobanov/PS5LM",
+      "stars": 891
+    },
+    {
+      "repository": "cocacola-lab/Recursia",
+      "stars": 117
+    },
+    {
+      "repository": "codewhale-hq/Codewhale",
+      "stars": 41220
+    },
+    {
+      "repository": "ComposioHQ/awesome-claude-skills",
+      "stars": 80752
+    },
+    {
+      "repository": "ComposioHQ/composio",
+      "stars": 31389
+    },
+    {
+      "repository": "Continuum-AI-Corp/OrcaReplay",
+      "stars": 1258
+    },
+    {
+      "repository": "CopilotKit/CopilotKit",
+      "stars": 39074
+    },
+    {
+      "repository": "coze-dev/coze-studio",
+      "stars": 21838
+    },
+    {
+      "repository": "crewAIInc/crewAI",
+      "stars": 61401
+    },
+    {
+      "repository": "crow-hq/llm-wiki-v2",
+      "stars": 350
+    },
+    {
+      "repository": "ctoldigital/axuse",
+      "stars": 815
+    },
+    {
+      "repository": "cube-js/cube",
+      "stars": 21323
+    },
+    {
+      "repository": "cv-cat/catbus",
+      "stars": 670
+    },
+    {
+      "repository": "D4Vinci/Scrapling",
+      "stars": 107365
+    },
+    {
+      "repository": "dagoSte/squadra",
+      "stars": 949
+    },
+    {
+      "repository": "dansugc/reverse-engineer-marketing",
+      "stars": 1269
+    },
+    {
+      "repository": "datawhalechina/happy-llm",
+      "stars": 35174
+    },
+    {
+      "repository": "datawhalechina/hello-agents",
+      "stars": 88337
+    },
+    {
+      "repository": "datawhalechina/zero-to-sglang",
+      "stars": 2416
+    },
+    {
+      "repository": "DayuanJiang/next-ai-draw-io",
+      "stars": 37271
+    },
+    {
+      "repository": "deeplearning4j/deeplearning4j",
+      "stars": 14291
+    },
+    {
+      "repository": "deeplethe/solid-glass",
+      "stars": 2199
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "stars": 27141
+    },
+    {
+      "repository": "Derrors/iphone-control",
+      "stars": 195
+    },
+    {
+      "repository": "deskmind-ai/deskmind",
+      "stars": 138
+    },
+    {
+      "repository": "DeusData/codebase-memory-mcp",
+      "stars": 49413
+    },
+    {
+      "repository": "DevDock-AI/claude-unlimited",
+      "stars": 366
+    },
+    {
+      "repository": "Developing-Gamer/agent-sim",
+      "stars": 653
+    },
+    {
+      "repository": "didilili/mianstack",
+      "stars": 233
+    },
+    {
+      "repository": "DietrichGebert/ponytail",
+      "stars": 202512
+    },
+    {
+      "repository": "dipakkr/awesome-ai-engineering",
+      "stars": 22665
+    },
+    {
+      "repository": "divagr18/qwenputer",
+      "stars": 879
+    },
+    {
+      "repository": "DIYgod/pinky",
+      "stars": 2936
+    },
+    {
+      "repository": "dmoshehun-prog/learn-from-materials",
+      "stars": 1515
+    },
+    {
+      "repository": "Dodaios/ste80-humanizer",
+      "stars": 1191
+    },
+    {
+      "repository": "dodo-labs-ai/mem-forge",
+      "stars": 106
+    },
+    {
+      "repository": "Dokploy/dokploy",
+      "stars": 38809
+    },
+    {
+      "repository": "dom-actions/doma",
+      "stars": 159
+    },
+    {
+      "repository": "DominikScholz/open-bot-avatar",
+      "stars": 959
+    },
+    {
+      "repository": "Domush/antigravity-plugin-context-mode",
+      "stars": 158
+    },
+    {
+      "repository": "Dongbumlee/ontosmith",
+      "stars": 302
+    },
+    {
+      "repository": "doop-design/doop",
+      "stars": 2445
+    },
+    {
+      "repository": "dottxt-ai/outlines",
+      "stars": 16027
+    },
+    {
+      "repository": "dragonked2/alphacode",
+      "stars": 711
+    },
+    {
+      "repository": "drawdb-io/drawdb",
+      "stars": 40465
+    },
+    {
+      "repository": "drawthingsai/local-code-community",
+      "stars": 182
+    },
+    {
+      "repository": "DuskBotAI/duskbot",
+      "stars": 710
+    },
+    {
+      "repository": "duty1g/x64dbg-mcp-server",
+      "stars": 2933
+    },
+    {
+      "repository": "duyongan/dots-agent",
+      "stars": 421
+    },
+    {
+      "repository": "dyad-sh/dyad",
+      "stars": 22494
+    },
+    {
+      "repository": "e2b-dev/awesome-ai-agents",
+      "stars": 31143
+    },
+    {
+      "repository": "e2b-dev/E2B",
+      "stars": 15085
+    },
+    {
+      "repository": "eagrafki-byte/ai--manus",
+      "stars": 139
+    },
+    {
+      "repository": "earayu/Mingle",
+      "stars": 209
+    },
+    {
+      "repository": "earthtojake/text-to-cad",
+      "stars": 27911
+    },
+    {
+      "repository": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 91792
+    },
+    {
+      "repository": "Edwardxlai/easyread",
+      "stars": 1463
+    },
+    {
+      "repository": "EKKOLearnAI/ekko-studio",
+      "stars": 11846
+    },
+    {
+      "repository": "EL4CTEO/blender-skills",
+      "stars": 3731
+    },
+    {
+      "repository": "EL4CTEO/fast-anything",
+      "stars": 5199
+    },
+    {
+      "repository": "EL4CTEO/shrink-anything",
+      "stars": 477
+    },
+    {
+      "repository": "elder-plinius/CL4R1T4S",
+      "stars": 53907
+    },
+    {
+      "repository": "elder-plinius/L1B3RT4S",
+      "stars": 23656
+    },
+    {
+      "repository": "eliasbiondo/antirion",
+      "stars": 432
+    },
+    {
+      "repository": "elizaOS/eliza",
+      "stars": 19940
+    },
+    {
+      "repository": "emanuele-em/kanzo",
+      "stars": 1418
+    },
+    {
+      "repository": "emcie-co/parlant",
+      "stars": 18363
+    },
+    {
+      "repository": "emir/AIKON",
+      "stars": 397
+    },
+    {
+      "repository": "emma-sue/AegisOps",
+      "stars": 312
+    },
+    {
+      "repository": "Entelligence-AI/agentplay",
+      "stars": 376
+    },
+    {
+      "repository": "eosphoros-ai/DB-GPT",
+      "stars": 20352
+    },
+    {
+      "repository": "erhanmeydan/kilnframe",
+      "stars": 127
+    },
+    {
+      "repository": "erkamyaman/rust-anything",
+      "stars": 12289
+    },
+    {
+      "repository": "erkamyaman/safe-anything",
+      "stars": 939
+    },
+    {
+      "repository": "erkamyaman/unslop-anything",
+      "stars": 1502
+    },
+    {
+      "repository": "Eurekaleo/awesome-ai-for-games",
+      "stars": 391
+    },
+    {
+      "repository": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "stars": 17438
+    },
+    {
+      "repository": "explosion/spaCy",
+      "stars": 34104
+    },
+    {
+      "repository": "f/prompts.chat",
+      "stars": 178994
+    },
+    {
+      "repository": "failsafe-security/artex",
+      "stars": 1045
+    },
+    {
+      "repository": "Fanqi89/dsh-craft-anything",
+      "stars": 482
+    },
+    {
+      "repository": "farion1231/cc-switch",
+      "stars": 158397
+    },
+    {
+      "repository": "fathah/hermes-desktop",
+      "stars": 14659
+    },
+    {
+      "repository": "Fazmin/AILearningGuide",
+      "stars": 273
+    },
+    {
+      "repository": "Fazmin/cve-intel",
+      "stars": 158
+    },
+    {
+      "repository": "feder-cr/Jobs_Applier_AI_Agent",
+      "stars": 32699
+    },
+    {
+      "repository": "fendouai/ViralForge",
+      "stars": 569
+    },
+    {
+      "repository": "FengZhenfei/carrel",
+      "stars": 799
+    },
+    {
+      "repository": "ferretgeek/prokbot-plus",
+      "stars": 167
+    },
+    {
+      "repository": "fidetolabs/qanat",
+      "stars": 336
+    },
+    {
+      "repository": "Fincept-Corporation/FinceptTerminal",
+      "stars": 34412
+    },
+    {
+      "repository": "firecrawl/firecrawl",
+      "stars": 214036
+    },
+    {
+      "repository": "fitchmultz/pi-posthorse",
+      "stars": 289
+    },
+    {
+      "repository": "flock-php/flock",
+      "stars": 672
+    },
+    {
+      "repository": "Folkbench/folkbench",
+      "stars": 5029
+    },
+    {
+      "repository": "FoShmily/ai-paper-system",
+      "stars": 543
+    },
+    {
+      "repository": "Fosowl/agenticSeek",
+      "stars": 27721
+    },
+    {
+      "repository": "fqgate/FQGate-agent",
+      "stars": 282
+    },
+    {
+      "repository": "freestylefly/awesome-gpt-image-2",
+      "stars": 36317
+    },
+    {
+      "repository": "freestylefly/WeChatBridge",
+      "stars": 2537
+    },
+    {
+      "repository": "FrigadeHQ/hob",
+      "stars": 619
+    },
+    {
+      "repository": "FrigadeHQ/yogurt",
+      "stars": 3979
+    },
+    {
+      "repository": "fumingyang2004/Tulpa",
+      "stars": 553
+    },
+    {
+      "repository": "GanyuanRan/Autoloom",
+      "stars": 429
+    },
+    {
+      "repository": "Garbo9779/XW-Agent-Saas",
+      "stars": 101
+    },
+    {
+      "repository": "gary23w/f-ck_data_brokers",
+      "stars": 3407
+    },
+    {
+      "repository": "gastownhall/beads",
+      "stars": 29272
+    },
+    {
+      "repository": "gauge-sh/gauge-cli",
+      "stars": 157
+    },
+    {
+      "repository": "Generated-Computers/Locals",
+      "stars": 828
+    },
+    {
+      "repository": "genspark-ai/genoffice",
+      "stars": 13211
+    },
+    {
+      "repository": "georgeding/Relate",
+      "stars": 72
+    },
+    {
+      "repository": "GetBrew/growth-engineer",
+      "stars": 221
+    },
+    {
+      "repository": "getpaseo/paseo",
+      "stars": 26522
+    },
+    {
+      "repository": "getzep/graphiti",
+      "stars": 33213
+    },
+    {
+      "repository": "ghorbelhamdi/buddy-android",
+      "stars": 360
+    },
+    {
+      "repository": "github/awesome-copilot",
+      "stars": 41722
+    },
+    {
+      "repository": "github/github-mcp-server",
+      "stars": 34887
+    },
+    {
+      "repository": "Giton22/kyllene",
+      "stars": 414
+    },
+    {
+      "repository": "gitroomhq/postiz-app",
+      "stars": 42776
+    },
+    {
+      "repository": "glincker/awesome-selfhosted-ai",
+      "stars": 146
+    },
+    {
+      "repository": "gogoymh/auto-ontology-mcp",
+      "stars": 567
+    },
+    {
+      "repository": "google/adk-python",
+      "stars": 22463
+    },
+    {
+      "repository": "GoogleCloudPlatform/generative-ai",
+      "stars": 18011
+    },
+    {
+      "repository": "googleworkspace/cli",
+      "stars": 32587
+    },
+    {
+      "repository": "Graphicle-AI/graphicle",
+      "stars": 629
+    },
+    {
+      "repository": "Graphify-Labs/graphify",
+      "stars": 155610
+    },
+    {
+      "repository": "guregodevo/memdoor",
+      "stars": 443
+    },
+    {
+      "repository": "GUYI-AI/gugu",
+      "stars": 369
+    },
+    {
+      "repository": "h9-tec/ai-roadmap-2026",
+      "stars": 201
+    },
+    {
+      "repository": "hacksider/Deep-Live-Cam",
+      "stars": 99053
+    },
+    {
+      "repository": "HandsOnLLM/Hands-On-Large-Language-Models",
+      "stars": 30518
+    },
+    {
+      "repository": "HanyuanWang/LiveStream-Agent-Studio",
+      "stars": 2059
+    },
+    {
+      "repository": "hanzohanzhe/Grandet",
+      "stars": 1639
+    },
+    {
+      "repository": "HaozheH3/awesome-rea-games",
+      "stars": 75
+    },
+    {
+      "repository": "harry0703/MoneyPrinterTurbo",
+      "stars": 146980
+    },
+    {
+      "repository": "Haruhi764/OmniCAD-Skill",
+      "stars": 307
+    },
+    {
+      "repository": "harvard-edge/cs249r_book",
+      "stars": 30362
+    },
+    {
+      "repository": "Harvil1/codeAgent",
+      "stars": 1013
+    },
+    {
+      "repository": "HBAI-Ltd/Toonflow-app",
+      "stars": 23365
+    },
+    {
+      "repository": "headroomlabs-ai/headroom",
+      "stars": 81221
+    },
+    {
+      "repository": "heaven999b/hello-agent-system",
+      "stars": 318
+    },
+    {
+      "repository": "helloianneo/ian-xhs-carousel",
+      "stars": 362
+    },
+    {
+      "repository": "helloianneo/ian-xiaohei-illustrations",
+      "stars": 13400
+    },
+    {
+      "repository": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+      "stars": 1520
+    },
+    {
+      "repository": "herdodp/snapgent-connector",
+      "stars": 363
+    },
+    {
+      "repository": "hesreallyhim/awesome-claude-code",
+      "stars": 59139
+    },
+    {
+      "repository": "hevnsnt/CVEngine",
+      "stars": 829
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "stars": 93648
+    },
+    {
+      "repository": "heyman333/agent-notion-template-docs",
+      "stars": 106
+    },
+    {
+      "repository": "Heyosseus/sloppy",
+      "stars": 240
+    },
+    {
+      "repository": "HimanshuMohanty-Git24/gitaviswa",
+      "stars": 144
+    },
+    {
+      "repository": "himovo/movo",
+      "stars": 808
+    },
+    {
+      "repository": "hirotomasato/yowes",
+      "stars": 224
+    },
+    {
+      "repository": "hiyouga/LlamaFactory",
+      "stars": 76339
+    },
+    {
+      "repository": "HKUDS/DeepTutor",
+      "stars": 64696
+    },
+    {
+      "repository": "HKUDS/LightRAG",
+      "stars": 40974
+    },
+    {
+      "repository": "HKUDS/nanobot",
+      "stars": 50474
+    },
+    {
+      "repository": "HKUDS/Vibe-Trading",
+      "stars": 39415
+    },
+    {
+      "repository": "holaboss-ai/holaOS",
+      "stars": 11326
+    },
+    {
+      "repository": "hongfaqiu/rokbot",
+      "stars": 218
+    },
+    {
+      "repository": "hridaya423/phonedriver",
+      "stars": 451
+    },
+    {
+      "repository": "HRuiCcc/RuiC-oc-ferry",
+      "stars": 770
+    },
+    {
+      "repository": "huang-sh/PiX",
+      "stars": 248
+    },
+    {
+      "repository": "huawei-csl/MACaQ",
+      "stars": 402
+    },
+    {
+      "repository": "huggingface/agents-course",
+      "stars": 35635
+    },
+    {
+      "repository": "huggingface/datasets",
+      "stars": 22202
+    },
+    {
+      "repository": "huggingface/transformers",
+      "stars": 169457
+    },
+    {
+      "repository": "hugohe3/ppt-master",
+      "stars": 81591
+    },
+    {
+      "repository": "huichengh/smartpark-ai-prototype",
+      "stars": 95
+    },
+    {
+      "repository": "hujjun/mcd-saver-strategist",
+      "stars": 1115
+    },
+    {
+      "repository": "Human-Agent-Society/reef",
+      "stars": 7573
+    },
+    {
+      "repository": "Hybirdss/Hycli",
+      "stars": 483
+    },
+    {
+      "repository": "hyperionaidev/smolmaxxing",
+      "stars": 1176
+    },
+    {
+      "repository": "hypit-ai/hypit",
+      "stars": 31993
+    },
+    {
+      "repository": "iamlukethedev/Herald-OS",
+      "stars": 674
+    },
+    {
+      "repository": "iii-hq/iii",
+      "stars": 18978
+    },
+    {
+      "repository": "imsai-sh/fish-pocket",
+      "stars": 489
+    },
+    {
+      "repository": "infiniflow/ragflow",
+      "stars": 94986
+    },
+    {
+      "repository": "Infisical/infisical",
+      "stars": 30924
+    },
+    {
+      "repository": "inikolax/remiqora",
+      "stars": 250
+    },
+    {
+      "repository": "INK-Q/agy-fast",
+      "stars": 3016
+    },
+    {
+      "repository": "Inkloom-art/inkloom",
+      "stars": 3192
+    },
+    {
+      "repository": "Interactive-Active-AI/NextTransformer",
+      "stars": 511
+    },
+    {
+      "repository": "interfere-inc/landmines",
+      "stars": 841
+    },
+    {
+      "repository": "invoke-ai/InvokeAI",
+      "stars": 29199
+    },
+    {
+      "repository": "iOfficeAI/AionUi",
+      "stars": 34599
+    },
+    {
+      "repository": "islandmed/SculptForge",
+      "stars": 817
+    },
+    {
+      "repository": "itshen/source-reading-methodology",
+      "stars": 141
+    },
+    {
+      "repository": "itsmostafa/system-one-connector",
+      "stars": 366
+    },
+    {
+      "repository": "ItzCrazyKns/Vane",
+      "stars": 38370
+    },
+    {
+      "repository": "IvenKooLab/loci",
+      "stars": 101
+    },
+    {
+      "repository": "jacke-pp/ai-wallet-binance",
+      "stars": 308
+    },
+    {
+      "repository": "jackson-cmd/risk-aware-trading-agents",
+      "stars": 513
+    },
+    {
+      "repository": "jackwener/DSH-Android",
+      "stars": 1121
+    },
+    {
+      "repository": "jackwener/OpenCLI",
+      "stars": 31527
+    },
+    {
+      "repository": "jaikydota/BullFlow",
+      "stars": 795
+    },
+    {
+      "repository": "janhq/jan",
+      "stars": 46314
+    },
+    {
+      "repository": "jazzenchen/agent-hud-open",
+      "stars": 1066
+    },
+    {
+      "repository": "jeecgboot/JeecgBoot",
+      "stars": 48690
+    },
+    {
+      "repository": "JEen-wang/Adaptive-rag",
+      "stars": 315
+    },
+    {
+      "repository": "jev-chat/jev-chat-jarvis",
+      "stars": 8560
+    },
+    {
+      "repository": "jev-chat/jev-chat-jarvis-mac",
+      "stars": 545
+    },
+    {
+      "repository": "jev-chat/jev-chat-windows",
+      "stars": 905
+    },
+    {
+      "repository": "jiabaobei/memory-bridge",
+      "stars": 607
+    },
+    {
+      "repository": "jianruntech/geo-score",
+      "stars": 37
+    },
+    {
+      "repository": "JimLiu/open-artifact",
+      "stars": 857
+    },
+    {
+      "repository": "jimoto-no-llm/rustdsh",
+      "stars": 110
+    },
+    {
+      "repository": "jingyaogong/minimind",
+      "stars": 73997
+    },
+    {
+      "repository": "jinzijian/EvoTrace",
+      "stars": 284
+    },
+    {
+      "repository": "jiwoochris/artex-global",
+      "stars": 5492
+    },
+    {
+      "repository": "jmanico/grim-prompter",
+      "stars": 690
+    },
+    {
+      "repository": "jo-inc/camofox-browser",
+      "stars": 12575
+    },
+    {
+      "repository": "JordyZomer/lemmalog",
+      "stars": 355
+    },
+    {
+      "repository": "jose-perez-thecloudgroup/ai--manus",
+      "stars": 139
+    },
+    {
+      "repository": "JosssphZhou/poki",
+      "stars": 2393
+    },
+    {
+      "repository": "JourniOne-ai/JourniOne-Planning-Skills",
+      "stars": 1192
+    },
+    {
+      "repository": "js713-lab/sonic-match-mcp",
+      "stars": 153
+    },
+    {
+      "repository": "jsdhwfmax/EvalForge",
+      "stars": 193
+    },
+    {
+      "repository": "judegomila/OnCo",
+      "stars": 246
+    },
+    {
+      "repository": "JuliusBrussee/caveman",
+      "stars": 124081
+    },
+    {
+      "repository": "JuneYaooo/rea-toon",
+      "stars": 350
+    },
+    {
+      "repository": "JunWan666/astrbot-for-android",
+      "stars": 446
+    },
+    {
+      "repository": "junxchan54-maker/mcd-cn-assistant",
+      "stars": 366
+    },
+    {
+      "repository": "justxor/claude-code-pro-course",
+      "stars": 358
+    },
+    {
+      "repository": "justxor/deepseek-local-guide-ru",
+      "stars": 198
+    },
+    {
+      "repository": "jwuthri-cloud/Tracely-ai",
+      "stars": 844
+    },
+    {
+      "repository": "KaelLee335/enterprise-support-agent-v2",
+      "stars": 145
+    },
+    {
+      "repository": "Kai-Jungsthoefel/SOMA",
+      "stars": 588
+    },
+    {
+      "repository": "KalyanKS-NLP/llm-engineer-toolkit",
+      "stars": 11093
+    },
+    {
+      "repository": "kanaworksai-hue/audio-studio-mcp",
+      "stars": 725
+    },
+    {
+      "repository": "kaomei/stickman-video-director",
+      "stars": 9368
+    },
+    {
+      "repository": "karuvanan/MiniMax-H3-Director-Cut-Studio",
+      "stars": 161
+    },
+    {
+      "repository": "Kayforkind/reimagine-it",
+      "stars": 218
+    },
+    {
+      "repository": "KelaoHu/dsh-lowtide",
+      "stars": 183
+    },
+    {
+      "repository": "KenKaiii/Roamies",
+      "stars": 514
+    },
+    {
+      "repository": "kenzz-devv/open-webui-talora-ai-workspace",
+      "stars": 46
+    },
+    {
+      "repository": "khalilur14103026/crypto-accumulation-scanner",
+      "stars": 211
+    },
+    {
+      "repository": "khoj-ai/khoj",
+      "stars": 38308
+    },
+    {
+      "repository": "kilolonion/agent-vscreen",
+      "stars": 212
+    },
+    {
+      "repository": "Kimberlying/ai-engineering-interview-100",
+      "stars": 116
+    },
+    {
+      "repository": "kkjiangk/agent-py",
+      "stars": 100
+    },
+    {
+      "repository": "KKKKhazix/agent-autoloop",
+      "stars": 6957
+    },
+    {
+      "repository": "KKKKhazix/AIHOT",
+      "stars": 11644
+    },
+    {
+      "repository": "KnifeLemon/Droidline",
+      "stars": 573
+    },
+    {
+      "repository": "koala73/worldmonitor",
+      "stars": 91382
+    },
+    {
+      "repository": "Kong/kong",
+      "stars": 44435
+    },
+    {
+      "repository": "kornia/kornia",
+      "stars": 12487
+    },
+    {
+      "repository": "kraayenjon/awesome-jev",
+      "stars": 209
+    },
+    {
+      "repository": "kuafuai/andee",
+      "stars": 5278
+    },
+    {
+      "repository": "kukemc/bili-cli",
+      "stars": 425
+    },
+    {
+      "repository": "kydlikebtc/awesome-grokbot",
+      "stars": 519
+    },
+    {
+      "repository": "kydlikebtc/awesome-jev",
+      "stars": 605
+    },
+    {
+      "repository": "labring/FastGPT",
+      "stars": 30128
+    },
+    {
+      "repository": "langbot-app/LangBot",
+      "stars": 19308
+    },
+    {
+      "repository": "langchain-ai/design-agent",
+      "stars": 783
+    },
+    {
+      "repository": "langchain-ai/langchain",
+      "stars": 150223
+    },
+    {
+      "repository": "langchain-ai/langgraph",
+      "stars": 45645
+    },
+    {
+      "repository": "langchain-ai/paid-media-agent",
+      "stars": 143
+    },
+    {
+      "repository": "langflow-ai/langflow",
+      "stars": 157053
+    },
+    {
+      "repository": "langgenius/dify",
+      "stars": 162210
+    },
+    {
+      "repository": "lawrencewzen/wx-bot",
+      "stars": 246
+    },
+    {
+      "repository": "leemysw/yovoice",
+      "stars": 2418
+    },
+    {
+      "repository": "leon-ai/leon",
+      "stars": 17743
+    },
+    {
+      "repository": "Leonxlnx/earshot",
+      "stars": 6181
+    },
+    {
+      "repository": "leostera/git-twig",
+      "stars": 380
+    },
+    {
+      "repository": "lexifina/global-law",
+      "stars": 2356
+    },
+    {
+      "repository": "liangjianshu/multimodal-image-retrieval",
+      "stars": 129
+    },
+    {
+      "repository": "libenxier-beep/codex-memories",
+      "stars": 104
+    },
+    {
+      "repository": "libingzheren/Jev-Mem",
+      "stars": 290
+    },
+    {
+      "repository": "LibreChat-AI/LibreChat",
+      "stars": 47714
+    },
+    {
+      "repository": "Lightning-AI/litgpt",
+      "stars": 13769
+    },
+    {
+      "repository": "Lightning-AI/pytorch-lightning",
+      "stars": 31483
+    },
+    {
+      "repository": "Lightricks/LTX-2",
+      "stars": 10471
+    },
+    {
+      "repository": "liguozheng-ac/Lingbo-Desk",
+      "stars": 218
+    },
+    {
+      "repository": "limelit-co/open",
+      "stars": 461
+    },
+    {
+      "repository": "Lincb522/GitGatto",
+      "stars": 346
+    },
+    {
+      "repository": "LingCore/WinShun",
+      "stars": 1341
+    },
+    {
+      "repository": "liuda30201/AI-Coding",
+      "stars": 616
+    },
+    {
+      "repository": "liyupi/ai-guide",
+      "stars": 22556
+    },
+    {
+      "repository": "liyupi/ai-promo-video-maker",
+      "stars": 514
+    },
+    {
+      "repository": "liyupi/dafeiyu-cleaner",
+      "stars": 167
+    },
+    {
+      "repository": "lizi600jin/dsh-ensp",
+      "stars": 306
+    },
+    {
+      "repository": "lobehub/lobehub",
+      "stars": 86317
+    },
+    {
+      "repository": "logitcai/tinybrain",
+      "stars": 584
+    },
+    {
+      "repository": "lrahimi24/applio-fp8",
+      "stars": 330
+    },
+    {
+      "repository": "lsdefine/GenericAgent",
+      "stars": 14488
+    },
+    {
+      "repository": "lucidrains/vit-pytorch",
+      "stars": 25599
+    },
+    {
+      "repository": "Lumidarin/agy-capsule",
+      "stars": 430
+    },
+    {
+      "repository": "lyogavin/airllm",
+      "stars": 43721
+    },
+    {
+      "repository": "mankidev/antialgorithm",
+      "stars": 1072
+    },
+    {
+      "repository": "marimo-team/marimo",
+      "stars": 23824
+    },
+    {
+      "repository": "mastra-ai/mastra",
+      "stars": 29930
+    },
+    {
+      "repository": "MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+      "stars": 18626
+    },
+    {
+      "repository": "mays69426/oobabooga-webui",
+      "stars": 502
+    },
+    {
+      "repository": "mem0ai/mem0",
+      "stars": 69832
+    },
+    {
+      "repository": "MemPalace/mempalace",
+      "stars": 60769
+    },
+    {
+      "repository": "microsoft/ai-agents-for-beginners",
+      "stars": 81354
+    },
+    {
+      "repository": "microsoft/AI-For-Beginners",
+      "stars": 71451
+    },
+    {
+      "repository": "microsoft/AirSim",
+      "stars": 18645
+    },
+    {
+      "repository": "microsoft/generative-ai-for-beginners",
+      "stars": 124651
+    },
+    {
+      "repository": "microsoft/graphrag",
+      "stars": 36796
+    },
+    {
+      "repository": "microsoft/playwright-mcp",
+      "stars": 40372
+    },
+    {
+      "repository": "microsoft/semantic-kernel",
+      "stars": 28820
+    },
+    {
+      "repository": "milvus-io/milvus",
+      "stars": 46774
+    },
+    {
+      "repository": "mindsdb/mindshub",
+      "stars": 39899
+    },
+    {
+      "repository": "Mintplex-Labs/anything-llm",
+      "stars": 68813
+    },
+    {
+      "repository": "miurla/morphic",
+      "stars": 9380
+    },
+    {
+      "repository": "mlflow/mlflow",
+      "stars": 29040
+    },
+    {
+      "repository": "molly554/whiteboard-ai-tutor",
+      "stars": 587
+    },
+    {
+      "repository": "morluto/rea",
+      "stars": 485327
+    },
+    {
+      "repository": "mrhlaingbwardev/agentic-hacking-skills",
+      "stars": 330
+    },
+    {
+      "repository": "mudler/LocalAI",
+      "stars": 50635
+    },
+    {
+      "repository": "mvanhorn/last30days-skill",
+      "stars": 78514
+    },
+    {
+      "repository": "n8n-io/n8n",
+      "stars": 212688
+    },
+    {
+      "repository": "NanmiCoder/cc-haha",
+      "stars": 15672
+    },
+    {
+      "repository": "Narcooo/inkos",
+      "stars": 11537
+    },
+    {
+      "repository": "nautechsystems/nautilus_trader",
+      "stars": 31964
+    },
+    {
+      "repository": "nengong/download-anything",
+      "stars": 277
+    },
+    {
+      "repository": "netdata/netdata",
+      "stars": 81724
+    },
+    {
+      "repository": "Netflix/metaflow",
+      "stars": 10374
+    },
+    {
+      "repository": "nexu-io/opengame",
+      "stars": 4308
+    },
+    {
+      "repository": "nexu-io/openmotion",
+      "stars": 17983
+    },
+    {
+      "repository": "NirDiamant/agents-towards-production",
+      "stars": 21968
+    },
+    {
+      "repository": "NirDiamant/GenAI_Agents",
+      "stars": 25167
+    },
+    {
+      "repository": "NirDiamant/RAG_Techniques",
+      "stars": 30594
+    },
+    {
+      "repository": "Niruthiya04/echomind-voice-assistant",
+      "stars": 210
+    },
+    {
+      "repository": "NJohansen/handle-mcp",
+      "stars": 181
+    },
+    {
+      "repository": "NousResearch/hermes-agent",
+      "stars": 267387
+    },
+    {
+      "repository": "novuhq/novu",
+      "stars": 40444
+    },
+    {
+      "repository": "NVIDIA-NeMo/Speech",
+      "stars": 18800
+    },
+    {
+      "repository": "obsidianmd/obsidian-skills",
+      "stars": 55458
+    },
+    {
+      "repository": "oil-oil/agy-fast-io",
+      "stars": 170
+    },
+    {
+      "repository": "ollama/ollama",
+      "stars": 188691
+    },
+    {
+      "repository": "onnx/onnx",
+      "stars": 21790
+    },
+    {
+      "repository": "onyx-dot-app/onyx",
+      "stars": 33608
+    },
+    {
+      "repository": "op7418/guizang-ppt-skill",
+      "stars": 30687
+    },
+    {
+      "repository": "open-webui/open-webui",
+      "stars": 159937
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "stars": 30965
+    },
+    {
+      "repository": "opendataloader-project/opendataloader-pdf",
+      "stars": 30381
+    },
+    {
+      "repository": "OpenHands/OpenHands",
+      "stars": 94668
+    },
+    {
+      "repository": "opensandbox-group/OpenSandbox",
+      "stars": 18060
+    },
+    {
+      "repository": "opensetlabs/openset-llm",
+      "stars": 2973
+    },
+    {
+      "repository": "openvinotoolkit/openvino",
+      "stars": 13378
+    },
+    {
+      "repository": "oriliz/agent-crop",
+      "stars": 336
+    },
+    {
+      "repository": "oss-invisible/dots",
+      "stars": 65
+    },
+    {
+      "repository": "oss-invisible/playwright_mcp",
+      "stars": 690
+    },
+    {
+      "repository": "owainlewis/awesome-artificial-intelligence",
+      "stars": 16912
+    },
+    {
+      "repository": "PaddlePaddle/PaddleOCR",
+      "stars": 93536
+    },
+    {
+      "repository": "Panniantong/Agent-Reach",
+      "stars": 116326
+    },
+    {
+      "repository": "paperclipai/paperclip",
+      "stars": 118563
+    },
+    {
+      "repository": "paperless-ngx/paperless-ngx",
+      "stars": 48842
+    },
+    {
+      "repository": "patchy631/ai-engineering-hub",
+      "stars": 42204
+    },
+    {
+      "repository": "pathwaycom/serviette",
+      "stars": 58655
+    },
+    {
+      "repository": "phil-haderer/pxc",
+      "stars": 213
+    },
+    {
+      "repository": "pierridotite/mobile-agent-testers",
+      "stars": 2968
+    },
+    {
+      "repository": "pingdotgg/t3code",
+      "stars": 85516
+    },
+    {
+      "repository": "Portkey-AI/gateway",
+      "stars": 13467
+    },
+    {
+      "repository": "PrefectHQ/fastmcp",
+      "stars": 28825
+    },
+    {
+      "repository": "promptfoo/promptfoo",
+      "stars": 27888
+    },
+    {
+      "repository": "punkpeye/awesome-mcp-servers",
+      "stars": 98683
+    },
+    {
+      "repository": "qianyiai/KuroCat",
+      "stars": 2389
+    },
+    {
+      "repository": "QwenLM/qwen-code",
+      "stars": 31061
+    },
+    {
+      "repository": "rasbt/LLMs-from-scratch",
+      "stars": 109373
+    },
+    {
+      "repository": "reason-machines/aspen",
+      "stars": 138
+    },
+    {
+      "repository": "recommenders-team/recommenders",
+      "stars": 22022
+    },
+    {
+      "repository": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": 1688
+    },
+    {
+      "repository": "replit/amuse",
+      "stars": 189
+    },
+    {
+      "repository": "rocketride-org/rocketride-server",
+      "stars": 19945
+    },
+    {
+      "repository": "rohitg00/agentmemory",
+      "stars": 30706
+    },
+    {
+      "repository": "rohitg00/ai-engineering-from-scratch",
+      "stars": 81311
+    },
+    {
+      "repository": "rowboatlabs/rowboat",
+      "stars": 18339
+    },
+    {
+      "repository": "rtk-ai/rtk",
+      "stars": 88382
+    },
+    {
+      "repository": "run-llama/llama_index",
+      "stars": 53089
+    },
+    {
+      "repository": "ruvnet/ruflo",
+      "stars": 82723
+    },
+    {
+      "repository": "ruvnet/RuView",
+      "stars": 105710
+    },
+    {
+      "repository": "samlheath/ldsr-portable-x64",
+      "stars": 284
+    },
+    {
+      "repository": "Sandflow-ai/sand3d",
+      "stars": 2436
+    },
+    {
+      "repository": "sansan0/TrendRadar",
+      "stars": 63997
+    },
+    {
+      "repository": "SAOS-3624/dsh-see-now",
+      "stars": 807
+    },
+    {
+      "repository": "ScrapeGraphAI/Scrapegraph-ai",
+      "stars": 33018
+    },
+    {
+      "repository": "screenpipe/screenpipe",
+      "stars": 22620
+    },
+    {
+      "repository": "seleniumartifact/t2i-fp8",
+      "stars": 285
+    },
+    {
+      "repository": "semantica-agi/semantica",
+      "stars": 14913
+    },
+    {
+      "repository": "shadcn-ui/ui",
+      "stars": 129603
+    },
+    {
+      "repository": "shanselman/sandbox-mcp",
+      "stars": 501
+    },
+    {
+      "repository": "shareAI-lab/learn-claude-code",
+      "stars": 81172
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 146461
+    },
+    {
+      "repository": "sickn33/agentic-awesome-skills",
+      "stars": 50642
+    },
+    {
+      "repository": "Significant-Gravitas/AutoGPT",
+      "stars": 188239
+    },
+    {
+      "repository": "simstudioai/sim",
+      "stars": 30250
+    },
+    {
+      "repository": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "stars": 449
+    },
+    {
+      "repository": "siyuan-note/siyuan",
+      "stars": 47488
+    },
+    {
+      "repository": "sksarvesh007/antiglaude",
+      "stars": 196
+    },
+    {
+      "repository": "sol1560/Captae",
+      "stars": 1599
+    },
+    {
+      "repository": "sous-labs/songe",
+      "stars": 1210
+    },
+    {
+      "repository": "sresarehumantoo/ARTEX-CC",
+      "stars": 408
+    },
+    {
+      "repository": "stefan-jansen/machine-learning-for-trading",
+      "stars": 22170
+    },
+    {
+      "repository": "steven2358/awesome-generative-ai",
+      "stars": 12877
+    },
+    {
+      "repository": "StormBrawlerSack/legwork-osint-ai-investigator",
+      "stars": 227
+    },
+    {
+      "repository": "strands-agents/harness-sdk",
+      "stars": 9329
+    },
+    {
+      "repository": "streamlit/streamlit",
+      "stars": 46578
+    },
+    {
+      "repository": "sybil-solutions/inference-optimisation-skill",
+      "stars": 3011
+    },
+    {
+      "repository": "tangency-labs/solidcraft",
+      "stars": 19388
+    },
+    {
+      "repository": "TauricResearch/TradingAgents",
+      "stars": 124263
+    },
+    {
+      "repository": "teableio/teable",
+      "stars": 22041
+    },
+    {
+      "repository": "Tencent/ncnn",
+      "stars": 24128
+    },
+    {
+      "repository": "Tencent/WeKnora",
+      "stars": 38553
+    },
+    {
+      "repository": "TencentCloud/Octop",
+      "stars": 12691
+    },
+    {
+      "repository": "TencentCloud/TencentDB-Agent-Memory",
+      "stars": 31293
+    },
+    {
+      "repository": "The-Art-of-Hacking/h4cker",
+      "stars": 30453
+    },
+    {
+      "repository": "The-Vibe-Company/quivr",
+      "stars": 39665
+    },
+    {
+      "repository": "thebodytheory01-commits/final-round-ai-desktop",
+      "stars": 212
+    },
+    {
+      "repository": "thedaviddias/Front-End-Checklist",
+      "stars": 74893
+    },
+    {
+      "repository": "thedotmack/claude-mem",
+      "stars": 121013
+    },
+    {
+      "repository": "TIGER-AI-Lab/WebsiteBench",
+      "stars": 868
+    },
+    {
+      "repository": "Timaga/noda-local-ai-notes",
+      "stars": 102
+    },
+    {
+      "repository": "tinyhumansai/openhuman",
+      "stars": 42965
+    },
+    {
+      "repository": "titanwings/distilly",
+      "stars": 26969
+    },
+    {
+      "repository": "titisseptian-SS/omniroute-explorer",
+      "stars": 212
+    },
+    {
+      "repository": "topapothecarycanal/ai--manus2.0",
+      "stars": 220
+    },
+    {
+      "repository": "topconstableinlet67/ai--manus2.0",
+      "stars": 216
+    },
+    {
+      "repository": "toppatronweave/ai--manus2.0",
+      "stars": 219
+    },
+    {
+      "repository": "TrooperFilter/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "trycua/cua",
+      "stars": 33563
+    },
+    {
+      "repository": "tt-a1i/archify",
+      "stars": 101965
+    },
+    {
+      "repository": "TurtleReside/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "Twigpine/openclaude",
+      "stars": 34609
+    },
+    {
+      "repository": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "Ultimateakiln/ai--manus2.0",
+      "stars": 211
+    },
+    {
+      "repository": "unclecode/crawl4ai",
+      "stars": 88241
+    },
+    {
+      "repository": "unslothai/unsloth",
+      "stars": 80585
+    },
+    {
+      "repository": "upstash/context7",
+      "stars": 65719
+    },
+    {
+      "repository": "usestrix/strix",
+      "stars": 78501
+    },
+    {
+      "repository": "VectifyAI/PageIndex",
+      "stars": 40855
+    },
+    {
+      "repository": "vectorize-io/hindsight",
+      "stars": 64367
+    },
+    {
+      "repository": "vercel/ai",
+      "stars": 28304
+    },
+    {
+      "repository": "viajatech/agente-isabella",
+      "stars": 210
+    },
+    {
+      "repository": "violetkomodolimit/ai--manus2.0",
+      "stars": 213
+    },
+    {
+      "repository": "Violetnyudress/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "virgiliojr94/book-to-skill",
+      "stars": 39412
+    },
+    {
+      "repository": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "VisionWormStudio/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "vixhal-baraiya/qwenFS",
+      "stars": 103
+    },
+    {
+      "repository": "vllm-project/vllm",
+      "stars": 97942
+    },
+    {
+      "repository": "VortexHostFeel/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "w01fb0ss/PiBot",
+      "stars": 766
+    },
+    {
+      "repository": "walkinglabs/learn-harness-engineering",
+      "stars": 26644
+    },
+    {
+      "repository": "wandb/openui",
+      "stars": 22769
+    },
+    {
+      "repository": "waooAI/waoowaoo",
+      "stars": 15022
+    },
+    {
+      "repository": "Watchlespeed/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "waw666waw666/RegisterHub",
+      "stars": 435
+    },
+    {
+      "repository": "weightcashiercupola/Gemini-Config-Checker-",
+      "stars": 255
+    },
+    {
+      "repository": "weldbladesmithwharf/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WerewolfEmuHub/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WestLocksmithSpout/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WharfBoulderColander/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WindGatorRise37/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WindowStaffGate11/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WingDataVacuum/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WinnerSpecialist/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "WireProvostPucker/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "wisemeadowlarkspike/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "wshobson/agents",
+      "stars": 43098
+    },
+    {
+      "repository": "WyrmClimberManacle/Gemini-Config-Checker-",
+      "stars": 253
+    },
+    {
+      "repository": "xbtlin/ai-berkshire",
+      "stars": 17307
+    },
+    {
+      "repository": "xerj-org/xerj",
+      "stars": 23079
+    },
+    {
+      "repository": "XinaTian/MROffice",
+      "stars": 5413
+    },
+    {
+      "repository": "yamadashy/repomix",
+      "stars": 29545
+    },
+    {
+      "repository": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "stars": 256
+    },
+    {
+      "repository": "yijiejiang/kaogong-school",
+      "stars": 196
+    },
+    {
+      "repository": "ysunyang4/Nexus",
+      "stars": 525
+    },
+    {
+      "repository": "ysunyang4/webagent",
+      "stars": 201
+    },
+    {
+      "repository": "YT-Proteus-bot/MineAgent",
+      "stars": 135
+    },
+    {
+      "repository": "yucezerey/turkish-anti-ai-skill",
+      "stars": 339
+    },
+    {
+      "repository": "yzsind/mydb",
+      "stars": 258
+    },
+    {
+      "repository": "zaxiu88888/issue-rag",
+      "stars": 506
+    },
+    {
+      "repository": "zhayujie/CowAgent",
+      "stars": 48157
+    },
+    {
+      "repository": "zhouxiaoka/autoclip",
+      "stars": 19814
+    },
+    {
+      "repository": "ZhuLinsen/daily_stock_analysis",
+      "stars": 75559
+    },
+    {
+      "repository": "ZSeven-W/dsh-game-studio",
+      "stars": 1067
+    }
+  ]
+}
