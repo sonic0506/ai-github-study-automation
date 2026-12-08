@@ -1,269 +1,260 @@
 {
   "version": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "maxDailyDrafts": 3,
   "candidates": [
     {
-      "repository": "wrong-nebula/forma",
-      "priority": 57.81,
+      "repository": "HKUDS/Game-Anything",
+      "priority": 55.71,
       "reasons": [
-        "growth_24h: +1455 stars",
+        "growth_24h: +2074 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 11304"
-      ],
-      "status": "selected"
-    },
-    {
-      "repository": "morluto/rea",
-      "priority": 49.44,
-      "reasons": [
-        "growth_24h: +941 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 491488"
+        "total_stars: 2856"
       ],
       "status": "selected"
     },
     {
       "repository": "pingdotgg/t3code",
-      "priority": 45.55,
+      "priority": 49.59,
       "reasons": [
-        "growth_24h: +893 stars",
+        "growth_24h: +1481 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 91223"
+        "total_stars: 92704"
+      ],
+      "status": "selected"
+    },
+    {
+      "repository": "morluto/rea",
+      "priority": 49.32,
+      "reasons": [
+        "growth_24h: +1335 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 492823"
       ],
       "status": "selected"
     },
     {
       "repository": "tt-a1i/archify",
-      "priority": 45.1,
+      "priority": 44.08,
       "reasons": [
-        "growth_24h: +869 stars",
+        "growth_24h: +1185 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 104605"
+        "total_stars: 105790"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "Panniantong/Agent-Reach",
+      "priority": 36.15,
+      "reasons": [
+        "growth_24h: +765 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 118427"
       ],
       "status": "queued"
     },
     {
       "repository": "ccch1mneyyy/dsh-Go",
-      "priority": 39.72,
+      "priority": 35.4,
       "reasons": [
-        "growth_24h: +727 stars",
+        "growth_24h: +811 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 39647"
+        "total_stars: 40458"
       ],
       "status": "queued"
     },
     {
-      "repository": "xerj-org/xerj",
-      "priority": 36.68,
+      "repository": "mvanhorn/last30days-skill",
+      "priority": 32.18,
       "reasons": [
-        "growth_24h: +642 stars",
+        "growth_24h: +588 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 25130"
+        "total_stars: 82060"
       ],
       "status": "queued"
     },
     {
       "repository": "Infisical/infisical",
-      "priority": 36.5,
+      "priority": 30.66,
       "reasons": [
-        "growth_24h: +621 stars",
+        "growth_24h: +581 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 32606"
+        "total_stars: 33187"
       ],
       "status": "queued"
     },
     {
-      "repository": "okimesem1983/blender-ai-mcp-addon",
-      "priority": 30.09,
+      "repository": "wrong-nebula/sculta",
+      "priority": 29.47,
       "reasons": [
-        "growth_24h: +556 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 1576"
+        "total_stars: 13106",
+        "new_repository"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "EL4CTEO/rust-blender-mcp",
+      "priority": 25.25,
+      "reasons": [
+        "total_stars: 828",
+        "new_repository"
       ],
       "status": "queued"
     },
     {
       "repository": "ollama/ollama",
-      "priority": 25.39,
+      "priority": 25.05,
       "reasons": [
-        "growth_24h: +119 stars",
+        "growth_24h: +152 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 189394"
+        "total_stars: 189546"
       ],
       "status": "queued"
     },
     {
-      "repository": "HKUDS/Game-Anything",
-      "priority": 25.17,
+      "repository": "liebridunin1973/meshmuse",
+      "priority": 24.66,
       "reasons": [
-        "total_stars: 782",
+        "total_stars: 559",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "arwidcool/BetterSPICE",
-      "priority": 24.51,
+      "repository": "aporiafox/AI-Xue",
+      "priority": 24.59,
       "reasons": [
-        "total_stars: 506",
+        "total_stars: 535",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "Oathbreaker-AI/oathburn",
-      "priority": 23.76,
+      "repository": "CybeDefend/cybedefend",
+      "priority": 24.49,
       "reasons": [
-        "total_stars: 311",
+        "total_stars: 501",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "KIvanow/sessionly",
-      "priority": 23.59,
+      "repository": "onuncapca1973/patchmind-free-api-for-blender",
+      "priority": 24.19,
       "reasons": [
-        "total_stars: 277",
+        "total_stars: 413",
         "new_repository"
       ],
       "status": "queued"
     },
     {
-      "repository": "TobyWang1996/animon",
-      "priority": 23.54,
+      "repository": "d3xvn/pawn",
+      "priority": 23.73,
       "reasons": [
-        "total_stars: 268",
-        "new_repository"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "enwove/flyx",
-      "priority": 23.47,
-      "reasons": [
-        "total_stars: 257",
+        "total_stars: 304",
         "new_repository"
       ],
       "status": "queued"
     },
     {
       "repository": "f/prompts.chat",
-      "priority": 23.41,
+      "priority": 23.65,
       "reasons": [
-        "growth_24h: +50 stars",
+        "growth_24h: +84 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 179369"
+        "total_stars: 179453"
       ],
       "status": "queued"
     },
     {
-      "repository": "huggingface/transformers",
-      "priority": 23.08,
+      "repository": "deemo0666/pallas-agent",
+      "priority": 23.53,
       "reasons": [
-        "growth_24h: +41 stars",
-        "repeated_top10: 1/7 days",
-        "total_stars: 169704"
+        "total_stars: 266",
+        "new_repository"
+      ],
+      "status": "queued"
+    },
+    {
+      "repository": "synvia-corp/Open-Higgsfield",
+      "priority": 22.94,
+      "reasons": [
+        "total_stars: 181",
+        "new_repository"
       ],
       "status": "queued"
     },
     {
       "repository": "Significant-Gravitas/AutoGPT",
-      "priority": 22.85,
+      "priority": 22.72,
       "reasons": [
-        "growth_24h: +27 stars",
+        "growth_24h: +32 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 188320"
+        "total_stars: 188352"
       ],
       "status": "queued"
     },
     {
-      "repository": "TileAreaNurture/Flux-Local-Ai",
-      "priority": 22.21,
+      "repository": "huggingface/transformers",
+      "priority": 22.58,
       "reasons": [
-        "total_stars: 112",
-        "new_repository"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "Toothulcompact/Flux-Local-Ai-Portable",
-      "priority": 22.21,
-      "reasons": [
-        "total_stars: 112",
-        "new_repository"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "TopDeliverer/Flux-Local-Ai-Windows",
-      "priority": 22.21,
-      "reasons": [
-        "total_stars: 112",
-        "new_repository"
-      ],
-      "status": "queued"
-    },
-    {
-      "repository": "dodo-labs-ai/apive",
-      "priority": 22.13,
-      "reasons": [
-        "total_stars: 106",
-        "new_repository"
+        "growth_24h: +33 stars",
+        "repeated_top10: 1/7 days",
+        "total_stars: 169737"
       ],
       "status": "queued"
     },
     {
       "repository": "affaan-m/ECC",
-      "priority": 38.99,
+      "priority": 42.64,
       "reasons": [
-        "growth_24h: +585 stars",
+        "growth_24h: +1023 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 317744",
+        "total_stars: 318767",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "DietrichGebert/ponytail",
-      "priority": 37.23,
+      "priority": 38.04,
       "reasons": [
-        "growth_24h: +545 stars",
+        "growth_24h: +819 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 205985",
+        "total_stars: 206804",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "firecrawl/firecrawl",
-      "priority": 32.06,
+      "priority": 31.53,
       "reasons": [
-        "growth_24h: +354 stars",
+        "growth_24h: +477 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 217609",
+        "total_stars: 218086",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "NousResearch/hermes-agent",
-      "priority": 28.75,
+      "priority": 28.47,
       "reasons": [
-        "growth_24h: +222 stars",
+        "growth_24h: +302 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 268789",
+        "total_stars: 269091",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
     },
     {
       "repository": "n8n-io/n8n",
-      "priority": 25.79,
+      "priority": 24.3,
       "reasons": [
-        "growth_24h: +127 stars",
+        "growth_24h: +104 stars",
         "repeated_top10: 1/7 days",
-        "total_stars: 213334",
+        "total_stars: 213438",
         "skip: study_exists"
       ],
       "status": "skipped_study_exists"
